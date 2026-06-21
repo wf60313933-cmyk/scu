@@ -1,0 +1,76 @@
+/* 全局設定與 RWD 基礎 */
+body {
+  font-family: 'Noto Sans TC', sans-serif;
+  background-color: #0f172a;
+  color: #f1f5f9;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* 導覽列 */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  background-color: #1e293b;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+}
+.logo { font-size: 1.5rem; font-weight: bold; color: #38bdf8; }
+.nav-link { display: flex; list-style: none; gap: 20px; }
+.nav-link a { color: #f1f5f9; text-decoration: none; font-weight: bold; }
+.btn-chat { border: 1px solid #38bdf8; padding: 5px 10px; border-radius: 5px; color: #38bdf8 !important; }
+
+/* 英雄區塊 */
+.hero { text-align: center; padding: 40px 5%; }
+.hero h1 { font-size: 2.5rem; }
+.highlight { color: #38bdf8; transition: color 0.3s ease; }
+.hero-buttons { margin-top: 20px; }
+button { font-family: inherit; cursor: pointer; transition: all 0.2s; }
+.btn-primary { background-color: #38bdf8; color: #0f172a; border: none; padding: 10px 20px; font-size: 1rem; font-weight: bold; border-radius: 8px; }
+.btn-primary:hover { background-color: #0284c7; color: white; }
+.btn-secondary { background-color: #3b82f6; color: white; border: none; padding: 10px 15px; border-radius: 6px; font-weight: bold; }
+.btn-secondary:hover { background-color: #2563eb; }
+
+/* 應用程式主要區塊 (Flexbox 排版) */
+.app-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px 5%;
+  justify-content: center;
+}
+.card {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 25px;
+  flex: 1;
+  min-width: 300px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+.card h2 { margin-top: 0; color: #38bdf8; border-bottom: 2px solid #334155; padding-bottom: 10px; }
+
+/* 聊天區塊樣式 */
+.chat-log { background-color: #0f172a; height: 250px; border-radius: 8px; padding: 15px; overflow-y: auto; margin-bottom: 15px; display: flex; flex-direction: column; gap: 10px; }
+.msg { padding: 10px 15px; border-radius: 8px; max-width: 80%; word-wrap: break-word; }
+.bot-msg { background-color: #334155; align-self: flex-start; border-left: 4px solid #38bdf8; }
+.user-msg { background-color: #0284c7; align-self: flex-end; color: white; }
+.input-group { display: flex; gap: 10px; }
+.input-group input { flex: 1; padding: 12px; border-radius: 6px; border: 1px solid #475569; background-color: #0f172a; color: white; font-size: 1rem; }
+
+/* 待辦事項區塊樣式 */
+.todo-header { display: flex; justify-content: space-between; align-items: center; }
+.btn-clear { background-color: #ef4444; color: white; border: none; padding: 6px 12px; border-radius: 5px; font-size: 0.9rem; }
+.btn-clear:hover { background-color: #dc2626; }
+.hint-text { font-size: 0.85rem; color: #94a3b8; margin-bottom: 15px; }
+#todo-list { list-style: none; padding: 0; margin: 0; max-height: 280px; overflow-y: auto; }
+#todo-list li { background-color: #334155; margin-bottom: 10px; padding: 15px; border-radius: 8px; display: flex; align-items: center; border-left: 4px solid #f59e0b; cursor: pointer; transition: transform 0.2s; }
+#todo-list li:hover { transform: translateX(5px); }
+#todo-list li.completed { opacity: 0.6; text-decoration: line-through; border-left-color: #10b981; }
+
+/* 響應式設計 (RWD) */
+@media (max-width: 800px) {
+  .nav-link { display: none; }
+  .app-container { flex-direction: column; }
+}

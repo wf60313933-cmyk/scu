@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oliver's AI Space - 期末專案</title>
+    <link rel="stylesheet" href="final.css">
+</head>
+<body>
+
+    <nav class="navbar">
+      <div class="logo" id="main-logo">Oliver's AI Space</div>
+      <ul class="nav-link">
+        <li><a href="#">首頁</a></li>
+        <li><a href="#">關於我們</a></li>
+        <li><a href="#" class="btn-chat">聯絡 AI</a></li>
+      </ul>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-content">
+        <h1 id="hero-title">我的未來，由<span class="highlight">Oliver</span>主宰</h1>
+        <p>這是我在東吳大學基礎網頁設計課的期末整合作品，結合 AI 指令辨識與智能待辦清單。</p>
+        <div class="hero-buttons">
+          <button class="btn-primary" onclick="changeColor()">✨ 切換專屬顏色</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="app-container">
+      
+      <div class="card chat-card">
+        <h2>💬 AI 虛擬助理</h2>
+        <div class="chat-log" id="chat-log">
+          <div class="msg bot-msg">您好！您可以跟我聊天，或是對我下達指令，例如：「<strong>提醒我 下週二要報告</strong>」。</div>
+        </div>
+        <div class="input-group">
+          <input type="text" id="ai-input" placeholder="請輸入指令或對話...">
+          <button class="btn-secondary" onclick="handleAICommand()">發送</button>
+        </div>
+      </div>
+
+      <div class="card todo-card">
+        <div class="todo-header">
+          <h2>📝 智能待辦清單</h2>
+          <button class="btn-clear" onclick="clearAllTodos()">清空全部</button>
+        </div>
+        <p class="hint-text">(點擊文字可標示完成，雙擊可刪除單筆任務)</p>
+        <ul id="todo-list">
+          </ul>
+      </div>
+      
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
